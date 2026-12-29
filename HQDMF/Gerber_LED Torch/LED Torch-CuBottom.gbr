@@ -1,0 +1,54 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-11-11T10:02:32+05:30*%
+%TF.ProjectId,LED Torch,4c454420-546f-4726-9368-2e6b69636164,1*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-11-11 10:02:32*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,ComponentPad*%
+%ADD10C,1.400000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11C,1.700000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD12R,1.800000X1.800000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD13C,1.800000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,R1,1*%
+%TO.N,Net-(SW1A-A)*%
+X137795000Y-85725000D03*
+%TO.P,R1,2*%
+%TO.N,/Led_Anode*%
+X137795000Y-93345000D03*
+%TD*%
+D11*
+%TO.P,SW1,1,A_1*%
+%TO.N,Net-(SW1A-A)*%
+X142165000Y-87327000D03*
+X148665000Y-87327000D03*
+%TO.P,SW1,2,B_2*%
+%TO.N,/battry_pos*%
+X142165000Y-91827000D03*
+X148665000Y-91827000D03*
+%TD*%
+D12*
+%TO.P,D1,1,K_1*%
+%TO.N,/Led_cathode*%
+X128270000Y-88265000D03*
+D13*
+%TO.P,D1,2,A_2*%
+%TO.N,/Led_Anode*%
+X128270000Y-90805000D03*
+%TD*%
+M02*
